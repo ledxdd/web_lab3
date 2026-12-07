@@ -1,0 +1,156 @@
+body {
+    margin: 0;
+    color: #222;
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+header {
+    display: block;
+    padding: 10px;
+    color: #222;
+    font-family: serif;
+    font-size: 20px;
+    background: #eee;
+}
+
+.student-info h1,
+.student-info p {
+    margin: 5px 0;
+}
+
+.student-info h1::first-letter {
+    color: #000;
+}
+
+main {
+    display: block;
+    margin: 20px;
+}
+
+.workspace {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.panel {
+    display: block;
+    flex: 1 1 400px;
+    min-width: 0;
+}
+
+fieldset {
+    margin: 0 0 12px;
+    padding: 0;
+    border: 0;
+}
+
+.checkboxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 6px;
+}
+
+.checkboxes label {
+    cursor: pointer;
+}
+
+.field {
+    display: block;
+    margin-bottom: 12px;
+}
+
+input[type="text"] {
+    width: 200px;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 6px;
+    color: inherit;
+    font: inherit;
+}
+
+input[aria-invalid="true"] {
+    border-color: red;
+}
+
+button {
+    margin: 5px;
+    padding: 6px 10px;
+    background: #eee;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.5;
+}
+
+.message {
+    min-height: 20px;
+}
+
+.error,
+.miss {
+    color: red;
+}
+
+.hit {
+    color: green;
+}
+
+canvas {
+    display: block;
+    width: 460px;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #999;
+    cursor: crosshair;
+}
+
+.legend {
+    display: flex;
+    gap: 20px;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 6px;
+    border: 1px solid #777;
+    text-align: center;
+}
+
+.radius-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.radius-legend > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.radius-swatch {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+}
+
+.point-info {
+    min-height: 36px;
+    font-size: 14px;
+}

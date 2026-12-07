@@ -1,0 +1,7 @@
+org/example/ControllerServlet.class
+org/example/Validator$Point.class
+org/example/AreaChecker.class
+org/example/CheckResult.class
+org/example/ResultsBean.class
+org/example/Validator.class
+org/example/AreaCheckServlet.class
